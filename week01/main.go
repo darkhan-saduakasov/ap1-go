@@ -6,7 +6,12 @@ import (
 )
 
 func main() {
-	periods := []int{14, 0, -3, 45}
+	var a, b, c int
+
+	fmt.Println("Enter 3 numbers:")
+	fmt.Scan(&a, &b, &c)
+
+	periods := []int{a, b, c}
 	reader := "teacher"
 	defer fmt.Println("done, defer1")
 	defer fmt.Println("done, closing report")
